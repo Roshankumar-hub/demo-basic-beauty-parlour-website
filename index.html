@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Auréa Beauty Lounge — Enhance Your Natural Beauty | Bengaluru</title>
+<meta name="description" content="Auréa Beauty Lounge — an elegant boutique beauty parlour in Bengaluru offering hair styling, facials & skin care, bridal makeup, hair spa, manicure & pedicure and waxing & threading. Book your appointment today." />
+<meta name="theme-color" content="#FEFBF8" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Auréa Beauty Lounge — Enhance Your Natural Beauty" />
+<meta property="og:description" content="A calm, softly-lit boutique beauty lounge in Bengaluru. Hair, skin, bridal and spa rituals performed with care." />
+<meta property="og:type" content="website" />
+
+<!-- Favicon (inline, no extra request) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F7E4DE'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='36' text-anchor='middle' fill='%23A86D5E'%3EA%3C/text%3E%3C/svg%3E" />
+
+<!-- Self-hosted fonts -->
+<link rel="preload" href="assets/fonts/Cormorant-500.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="assets/fonts/Jost-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- ============================= HEADER ============================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+
+    <a href="#home" class="brand" aria-label="Auréa Beauty Lounge — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 48 48" width="38" height="38" fill="none" stroke="currentColor" stroke-width="1.1">
+          <circle cx="24" cy="24" r="21.4"/>
+          <path d="M24 33.5c-5.6-3.1-9-7.2-9-11.4a4.6 4.6 0 0 1 9-1.3 4.6 4.6 0 0 1 9 1.3c0 4.2-3.4 8.3-9 11.4Z" stroke-linejoin="round"/>
+          <path d="M24 10.6v2.6M17.4 13.4l1 2.4M30.6 13.4l-1 2.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Auréa</span>
+        <span class="brand-sub">Beauty Lounge</span>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary">
+      <ul>
+        <li><a class="nav-link" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#gallery">Gallery</a></li>
+        <li><a class="nav-link" href="#why">Why Us</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <a href="#contact" class="btn btn-primary btn-sm header-cta">Book Appointment</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile navigation panel -->
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#why">Why Choose Us</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <a class="btn btn-primary mobile-nav-cta" data-whatsapp href="#">Book on WhatsApp</a>
+  <p class="mobile-nav-note">Indiranagar, Bengaluru · Mon–Sat 10am–8pm</p>
+</div>
+<div class="nav-scrim" id="navScrim" hidden></div>
+
+<main id="main">
+
+  <!-- ============================= HERO ============================= -->
+  <section class="hero" id="home">
+    <div class="hero-media">
+      <picture>
+        <source srcset="assets/img/hero.webp" type="image/webp" />
+        <img src="assets/img/hero.jpg" alt="Elegant beauty salon interior with blush velvet chairs, gold arched mirrors and fresh roses" width="1800" height="1013" fetchpriority="high" decoding="async" />
+      </picture>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="container hero-inner">
+      <p class="eyebrow eyebrow-light reveal">Boutique Beauty Lounge · Bengaluru</p>
+      <h1 class="hero-title reveal" style="--d:.08s">Enhance Your<br /><em>Natural Beauty.</em></h1>
+      <p class="hero-text reveal" style="--d:.16s">
+        A calm, softly-lit studio where expert hands, premium products and unhurried care
+        come together — so you leave feeling effortlessly, unmistakably yourself.
+      </p>
+      <div class="hero-actions reveal" style="--d:.24s">
+        <a class="btn btn-primary" data-whatsapp href="#contact">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.15-4.76-4.15-4.9-4.34-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.56-.36.75-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.13.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.61-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.33.07.12.07.68-.17 1.36Z"/></svg>
+          Book Appointment
+        </a>
+        <a class="btn btn-ghost" href="#services">Explore Services</a>
+      </div>
+
+      <ul class="hero-trust reveal" style="--d:.32s">
+        <li><strong>4.9</strong><span>Average rating</span></li>
+        <li><strong>12+</strong><span>Years of care</span></li>
+        <li><strong>15k+</strong><span>Happy clients</span></li>
+      </ul>
+    </div>
+
+    <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+      <span class="scroll-cue-line" aria-hidden="true"></span>
+      <span class="scroll-cue-text">Scroll</span>
+    </a>
+  </section>
+
+  <!-- ============================= ABOUT ============================= -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+
+      <div class="about-media reveal">
+        <div class="about-media-frame">
+          <picture>
+            <source srcset="assets/img/about.webp" type="image/webp" />
+            <img src="assets/img/about.jpg" alt="Beauty therapist in a blush uniform consulting warmly with a client inside the Auréa lounge" width="800" height="1000" loading="lazy" decoding="async" />
+          </picture>
+        </div>
+        <div class="about-badge">
+          <span class="about-badge-num">12<span>+</span></span>
+          <span class="about-badge-label">Years of<br />beautiful care</span>
+        </div>
+        <div class="about-dots" aria-hidden="true"></div>
+      </div>
+
+      <div class="about-copy">
+        <p class="eyebrow reveal">Our Story</p>
+        <h2 class="section-title reveal" style="--d:.06s">A quiet luxury salon,<br />built around <em>you.</em></h2>
+        <p class="reveal" style="--d:.12s">
+          Auréa began in 2012 as a two-chair studio with one simple belief — that beauty
+          should feel personal and never rushed. Today, our team of certified stylists,
+          skin therapists and bridal artists welcome you into a space designed for slowing down.
+        </p>
+        <p class="reveal" style="--d:.18s">
+          Every ritual begins with a conversation. We listen first, advise honestly, and use
+          only professional-grade products that suit your skin and hair — because the goal was
+          never to change you, only to let your best self show.
+        </p>
+
+        <ul class="about-highlights reveal" style="--d:.24s">
+          <li><span class="tick" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8.4 6.2 11.6 13 4.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>Beauty with care</li>
+          <li><span class="tick" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8.4 6.2 11.6 13 4.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>Honest, expert advice</li>
+          <li><span class="tick" aria-hidden="true">
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8.4 6.2 11.6 13 4.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>Comfort comes first</li>
+        </ul>
+
+        <div class="about-signature reveal" style="--d:.3s">
+          <span class="sig">Auréa</span>
+          <span class="sig-meta">Priyanka Rao<br /><small>Founder &amp; Lead Artist</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SERVICES ============================= -->
+  <section class="section section-blush services" id="services">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow reveal">What We Offer</p>
+        <h2 class="section-title reveal" style="--d:.06s">Our Beauty <em>Services</em></h2>
+        <p class="section-lead reveal" style="--d:.12s">
+          Thoughtfully curated treatments for hair, skin and special moments — each one
+          performed with professional products and a gentle touch.
+        </p>
+      </header>
+
+      <div class="service-grid">
+        <!-- Card 1 -->
+        <article class="service-card reveal">
+          <div class="service-media">
+            <picture>
+              <source srcset="assets/img/service-hair.webp" type="image/webp" />
+              <img src="assets/img/service-hair.jpg" alt="Hairstylist blow-drying and styling a client's long wavy hair" width="700" height="933" loading="lazy" decoding="async" />
+            </picture>
+            <span class="service-tag">Hair</span>
+          </div>
+          <div class="service-body">
+            <h3>Hair Styling &amp; Haircuts</h3>
+            <p>Precision cuts, soft layers and blow-dry finishes shaped to your face and routine.</p>
+            <div class="service-foot">
+              <span class="service-price">From ₹599</span>
+              <a class="service-link" data-whatsapp href="#" aria-label="Book Hair Styling and Haircuts on WhatsApp">Book <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="service-card reveal" style="--d:.08s">
+          <div class="service-media">
+            <picture>
+              <source srcset="assets/img/service-facial.webp" type="image/webp" />
+              <img src="assets/img/service-facial.jpg" alt="Woman relaxing during a professional facial massage" width="700" height="933" loading="lazy" decoding="async" />
+            </picture>
+            <span class="service-tag">Skin</span>
+          </div>
+          <div class="service-body">
+            <h3>Facial &amp; Skin Care</h3>
+            <p>Deep-cleansing, hydration and glow facials matched to your skin type and concerns.</p>
+            <div class="service-foot">
+              <span class="service-price">From ₹1,499</span>
+              <a class="service-link" data-whatsapp href="#" aria-label="Book Facial and Skin Care on WhatsApp">Book <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="service-card reveal" style="--d:.16s">
+          <div class="service-media">
+            <picture>
+              <source srcset="assets/img/service-bridal.webp" type="image/webp" />
+              <img src="assets/img/service-bridal.jpg" alt="Bridal makeup artist applying blush to a smiling bride" width="700" height="933" loading="lazy" decoding="async" />
+            </picture>
+            <span class="service-tag">Bridal</span>
+          </div>
+          <div class="service-body">
+            <h3>Bridal Makeup</h3>
+            <p>HD &amp; airbrush bridal looks with draping, hairstyling and a pre-wedding trial.</p>
+            <div class="service-foot">
+              <span class="service-price">From ₹12,999</span>
+              <a class="service-link" data-whatsapp href="#" aria-label="Book Bridal Makeup on WhatsApp">Enquire <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="service-card reveal">
+          <div class="service-media">
+            <picture>
+              <source srcset="assets/img/service-hairspa.webp" type="image/webp" />
+              <img src="assets/img/service-hairspa.jpg" alt="Client enjoying a relaxing hair spa head massage at the wash basin" width="700" height="933" loading="lazy" decoding="async" />
+            </picture>
+            <span class="service-tag">Spa</span>
+          </div>
+          <div class="service-body">
+            <h3>Hair Spa</h3>
+            <p>Nourishing scalp rituals and steam therapy that restore softness, shine and calm.</p>
+            <div class="service-foot">
+              <span class="service-price">From ₹999</span>
+              <a class="service-link" data-whatsapp href="#" aria-label="Book Hair Spa on WhatsApp">Book <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="service-card reveal" style="--d:.08s">
+          <div class="service-media">
+            <picture>
+              <source srcset="assets/img/service-manicure.webp" type="image/webp" />
+              <img src="assets/img/service-manicure.jpg" alt="Nail technician applying glossy nude polish during a manicure" width="700" height="933" loading="lazy" decoding="async" />
+            </picture>
+            <span class="service-tag">Nails</span>
+          </div>
+          <div class="service-body">
+            <h3>Manicure &amp; Pedicure</h3>
+            <p>Warm soaks, gentle exfoliation and a flawless polish in the shade of your choice.</p>
+            <div class="service-foot">
+              <span class="service-price">From ₹799</span>
+              <a class="service-link" data-whatsapp href="#" aria-label="Book Manicure and Pedicure on WhatsApp">Book <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="service-card reveal" style="--d:.16s">
+          <div class="service-media">
+            <picture>
+              <source srcset="assets/img/service-threading.webp" type="image/webp" />
+              <img src="assets/img/service-threading.jpg" alt="Beautician shaping a client's eyebrows with cotton thread" width="700" height="933" loading="lazy" decoding="async" />
+            </picture>
+            <span class="service-tag">Grooming</span>
+          </div>
+          <div class="service-body">
+            <h3>Waxing &amp; Threading</h3>
+            <p>Hygienic roll-on waxing and precise eyebrow threading with single-use supplies.</p>
+            <div class="service-foot">
+              <span class="service-price">From ₹199</span>
+              <a class="service-link" data-whatsapp href="#" aria-label="Book Waxing and Threading on WhatsApp">Book <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="services-note reveal">
+        Not sure what your hair or skin needs? <a href="#contact">Talk to our team</a> — a consultation is always complimentary.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============================= GALLERY ============================= -->
+  <section class="section gallery" id="gallery">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow reveal">A Look Inside</p>
+        <h2 class="section-title reveal" style="--d:.06s">Our <em>Gallery</em></h2>
+        <p class="section-lead reveal" style="--d:.12s">
+          Soft light, quiet corners and the small details that make every visit feel like a pause.
+        </p>
+      </header>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-item reveal" type="button" data-full="assets/img/g-salon-1.jpg" data-caption="Our reception lounge">
+          <picture><source srcset="assets/img/g-salon-1.webp" type="image/webp" /><img src="assets/img/g-salon-1.jpg" alt="Marble and rose-gold reception desk with fresh flowers" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Reception lounge</span></span>
+        </button>
+
+        <button class="gallery-item gallery-item-tall reveal" type="button" data-full="assets/img/g-hair.jpg" data-caption="Signature blow-dry styling">
+          <picture><source srcset="assets/img/g-hair.webp" type="image/webp" /><img src="assets/img/g-hair.jpg" alt="Hairstylist creating soft waves on a smiling client" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Signature blow-dry</span></span>
+        </button>
+
+        <button class="gallery-item reveal" type="button" data-full="assets/img/g-portrait.jpg" data-caption="Glow facial results">
+          <picture><source srcset="assets/img/g-portrait.webp" type="image/webp" /><img src="assets/img/g-portrait.jpg" alt="Beauty portrait of a woman with glowing dewy skin" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Glow facial results</span></span>
+        </button>
+
+        <button class="gallery-item reveal" type="button" data-full="assets/img/g-nails.jpg" data-caption="Manicure bar">
+          <picture><source srcset="assets/img/g-nails.webp" type="image/webp" /><img src="assets/img/g-nails.jpg" alt="Elegant nude-pink manicure in progress" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Manicure bar</span></span>
+        </button>
+
+        <button class="gallery-item reveal" type="button" data-full="assets/img/g-spa.jpg" data-caption="Hair spa ritual">
+          <picture><source srcset="assets/img/g-spa.webp" type="image/webp" /><img src="assets/img/g-spa.jpg" alt="Client enjoying a hair spa scalp massage" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Hair spa ritual</span></span>
+        </button>
+
+        <button class="gallery-item gallery-item-tall reveal" type="button" data-full="assets/img/g-salon-2.jpg" data-caption="Soft-lit interiors">
+          <picture><source srcset="assets/img/g-salon-2.webp" type="image/webp" /><img src="assets/img/g-salon-2.jpg" alt="Blush pink salon interior with marble floors and chandeliers" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Soft-lit interiors</span></span>
+        </button>
+
+        <button class="gallery-item reveal" type="button" data-full="assets/img/g-bride.jpg" data-caption="Bridal artistry">
+          <picture><source srcset="assets/img/g-bride.webp" type="image/webp" /><img src="assets/img/g-bride.jpg" alt="Makeup artist finishing a bride's look" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>Bridal artistry</span></span>
+        </button>
+
+        <button class="gallery-item reveal" type="button" data-full="assets/img/g-salon-3.jpg" data-caption="The salon floor">
+          <picture><source srcset="assets/img/g-salon-3.webp" type="image/webp" /><img src="assets/img/g-salon-3.jpg" alt="Arched gold mirrors and styling chairs on the salon floor" width="760" height="760" loading="lazy" decoding="async" /></picture>
+          <span class="gallery-hover"><span>The salon floor</span></span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= WHY CHOOSE US ============================= -->
+  <section class="section section-blush why" id="why">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow reveal">The Auréa Difference</p>
+        <h2 class="section-title reveal" style="--d:.06s">Why Choose <em>Us</em></h2>
+      </header>
+
+      <div class="why-grid">
+        <article class="why-card reveal">
+          <span class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 27c5-3.6 8.4-7.6 8.4-11.4a4.5 4.5 0 0 0-8.4-2.3 4.5 4.5 0 0 0-8.4 2.3C7.6 19.4 11 23.4 16 27Z"/>
+              <path d="M16 5.5V7M10 7.6l1 1.6M22 7.6l-1 1.6"/>
+            </svg>
+          </span>
+          <h3>Professional Beauty Experts</h3>
+          <p>Certified stylists and skin therapists with 5–15 years of hands-on experience, trained in the latest techniques.</p>
+        </article>
+
+        <article class="why-card reveal" style="--d:.08s">
+          <span class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 6h10l1.6 3.6H9.4L11 6Z"/>
+              <path d="M9.4 9.6h13.2v14.2a2 2 0 0 1-2 2H11.4a2 2 0 0 1-2-2V9.6Z"/>
+              <path d="M16 14v6.5M13.4 16h5.2"/>
+            </svg>
+          </span>
+          <h3>Quality Products</h3>
+          <p>We use professional, dermatologist-tested brands — never diluted, never compromised on your skin.</p>
+        </article>
+
+        <article class="why-card reveal" style="--d:.16s">
+          <span class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 5.5 25 9v7.4c0 5.1-3.6 8.6-9 10.1-5.4-1.5-9-5-9-10.1V9l9-3.5Z"/>
+              <path d="M12.2 16.4 15 19.2l5-5.2"/>
+            </svg>
+          </span>
+          <h3>Hygienic Environment</h3>
+          <p>Sterilised tools, single-use disposables and daily deep-cleaned stations — always, for every guest.</p>
+        </article>
+
+        <article class="why-card reveal" style="--d:.24s">
+          <span class="why-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="16" cy="12" r="4.2"/>
+              <path d="M8 26c0-4.1 3.6-6.6 8-6.6s8 2.5 8 6.6"/>
+              <path d="M23.5 10.5c1.7.4 2.6 1.9 2.2 3.5"/>
+            </svg>
+          </span>
+          <h3>Friendly Service</h3>
+          <p>A warm welcome, a cup of chai and a team that remembers your name — and your preferences.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TESTIMONIALS ============================= -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <header class="section-head">
+        <p class="eyebrow reveal">Kind Words</p>
+        <h2 class="section-title reveal" style="--d:.06s">What Our Clients <em>Say</em></h2>
+        <p class="section-lead reveal" style="--d:.12s">
+          Sample reviews shown for demonstration purposes.
+        </p>
+      </header>
+
+      <div class="testimonial-grid">
+        <figure class="testimonial-card reveal">
+          <span class="demo-badge">Demo review</span>
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+          </div>
+          <blockquote>
+            “I came in for a trim and left with the healthiest my hair has felt in years.
+            They explained every step and never once upsold me. Genuinely the calmest
+            salon experience I've had in the city.”
+          </blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">A</span>
+            <span class="who">
+              <strong>Ananya R.</strong>
+              <small>Haircut &amp; Hair Spa</small>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial-card reveal" style="--d:.1s">
+          <span class="demo-badge">Demo review</span>
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+          </div>
+          <blockquote>
+            “My bridal trial and wedding-day makeup were flawless — it lasted through a
+            twelve-hour function and countless photographs. The team was so patient with
+            my mother and sister too.”
+          </blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">P</span>
+            <span class="who">
+              <strong>Priya S.</strong>
+              <small>Bridal Makeup</small>
+            </span>
+          </figcaption>
+        </figure>
+
+        <figure class="testimonial-card reveal" style="--d:.2s">
+          <span class="demo-badge">Demo review</span>
+          <div class="stars" role="img" aria-label="5 out of 5 stars">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+          </div>
+          <blockquote>
+            “The space feels like a little retreat — soft lighting, fresh flowers, beautiful
+            products. My monthly facial here is the one appointment I never reschedule.”
+          </blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">M</span>
+            <span class="who">
+              <strong>Meera K.</strong>
+              <small>Facial &amp; Skin Care</small>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CTA BAND ============================= -->
+  <section class="cta-band">
+    <picture>
+      <source srcset="assets/img/cta-bg.webp" type="image/webp" />
+      <img src="assets/img/cta-bg.jpg" alt="" aria-hidden="true" width="1600" height="685" loading="lazy" decoding="async" />
+    </picture>
+    <div class="cta-band-inner container">
+      <p class="eyebrow eyebrow-light reveal">Reserve Your Seat</p>
+      <h2 class="cta-band-title reveal" style="--d:.06s">Your moment of calm<br />is one message away.</h2>
+      <div class="cta-band-actions reveal" style="--d:.12s">
+        <a class="btn btn-primary" data-whatsapp href="#contact">Book on WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+919876543210">Call +91 98765 43210</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= CONTACT ============================= -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <header class="section-head section-head-left">
+        <p class="eyebrow reveal">Visit Us</p>
+        <h2 class="section-title reveal" style="--d:.06s">Get in <em>Touch</em></h2>
+        <p class="section-lead reveal" style="--d:.12s">
+          Walk in or message us to reserve your slot — we'll confirm within a few minutes during working hours.
+        </p>
+      </header>
+
+      <div class="contact-grid">
+
+        <div class="contact-info">
+          <ul class="contact-list">
+            <li class="reveal">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.6 5.6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+              </span>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                <small>Placeholder number — replace with your salon line</small>
+              </div>
+            </li>
+
+            <li class="reveal" style="--d:.06s">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+              </span>
+              <div>
+                <h3>Address</h3>
+                <p>No. 24, 1st Cross, 12th Main Road,<br />Indiranagar, Bengaluru — 560038</p>
+                <small>Placeholder address</small>
+              </div>
+            </li>
+
+            <li class="reveal" style="--d:.12s">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.4V12l3 1.8"/></svg>
+              </span>
+              <div>
+                <h3>Opening Hours</h3>
+                <p class="hours">
+                  <span>Monday – Saturday</span><span>10:00 am – 8:00 pm</span>
+                  <span>Sunday</span><span>11:00 am – 6:00 pm</span>
+                </p>
+                <small>Last appointment one hour before closing</small>
+              </div>
+            </li>
+          </ul>
+
+          <a class="btn btn-whatsapp reveal" style="--d:.18s" data-whatsapp href="#">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.15-4.76-4.15-4.9-4.34-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.56-.36.75-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.13.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.61-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.33.07.12.07.68-.17 1.36Z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <p class="contact-note reveal">Placeholder WhatsApp number — swap it in one line of code.</p>
+        </div>
+
+        <div class="map-placeholder reveal" style="--d:.08s" role="img" aria-label="Placeholder for an embedded Google Map of the salon location">
+          <div class="map-art" aria-hidden="true">
+            <span class="map-road map-road-1"></span>
+            <span class="map-road map-road-2"></span>
+            <span class="map-road map-road-3"></span>
+            <span class="map-block map-block-1"></span>
+            <span class="map-block map-block-2"></span>
+            <span class="map-block map-block-3"></span>
+          </div>
+          <div class="map-content">
+            <span class="map-pin" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>
+            </span>
+            <p class="map-title">Google Maps Placeholder</p>
+            <p class="map-sub">Embed your salon's map here — this block is ready to be replaced with an iframe.</p>
+            <a class="btn btn-outline btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=Indiranagar+Bengaluru" target="_blank" rel="noopener noreferrer">Open in Google Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+
+    <div class="footer-brand">
+      <a href="#home" class="brand brand-footer" aria-label="Auréa Beauty Lounge — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.1">
+            <circle cx="24" cy="24" r="21.4"/>
+            <path d="M24 33.5c-5.6-3.1-9-7.2-9-11.4a4.6 4.6 0 0 1 9-1.3 4.6 4.6 0 0 1 9 1.3c0 4.2-3.4 8.3-9 11.4Z" stroke-linejoin="round"/>
+            <path d="M24 10.6v2.6M17.4 13.4l1 2.4M30.6 13.4l-1 2.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Auréa</span>
+          <span class="brand-sub">Beauty Lounge</span>
+        </span>
+      </a>
+      <p class="footer-blurb">
+        A boutique beauty lounge in Bengaluru for hair, skin, bridal and spa rituals —
+        performed with expertise, hygiene and genuine warmth.
+      </p>
+      <div class="socials">
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.1" cy="6.9" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.87.24-1.46 1.5-1.46H16.9V4.4c-.3-.04-1.3-.13-2.46-.13-2.44 0-4.1 1.49-4.1 4.22v2.9H7.7v3h2.64V21h3.26Z"/></svg>
+        </a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2.6" y="5.4" width="18.8" height="13.2" rx="4"/><path d="M10.4 9.4 15 12l-4.6 2.6V9.4Z" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a data-whatsapp href="#" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.15-4.76-4.15-4.9-4.34-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.56-.36.75-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.13.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.61-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.33.07.12.07.68-.17 1.36Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <nav class="footer-col" aria-label="Footer navigation">
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer-col" aria-label="Services navigation">
+      <h3>Services</h3>
+      <ul>
+        <li><a href="#services">Hair Styling &amp; Haircuts</a></li>
+        <li><a href="#services">Facial &amp; Skin Care</a></li>
+        <li><a href="#services">Bridal Makeup</a></li>
+        <li><a href="#services">Hair Spa</a></li>
+        <li><a href="#services">Manicure &amp; Pedicure</a></li>
+        <li><a href="#services">Waxing &amp; Threading</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer-col footer-contact">
+      <h3>Visit Us</h3>
+      <p>No. 24, 1st Cross, 12th Main Road,<br />Indiranagar, Bengaluru — 560038</p>
+      <p><a href="tel:+919876543210">+91 98765 43210</a><br />
+         <a href="mailto:hello@aureabeauty.example">hello@aureabeauty.example</a></p>
+      <p class="footer-hours">Mon–Sat 10am–8pm<br />Sun 11am–6pm</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© <span id="year">2026</span> Auréa Beauty Lounge. All rights reserved.</p>
+      <p class="footer-demo">Demo website — content, prices and contact details are placeholders.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="whatsapp-fab" data-whatsapp href="#" aria-label="Book an appointment on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2Zm5.8 14.09c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.15-4.76-4.15-4.9-4.34-.14-.19-1.16-1.55-1.16-2.95 0-1.4.73-2.09.99-2.38.26-.29.56-.36.75-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.13.56.16.27.71 1.17 1.53 1.9 1.05.94 1.94 1.23 2.21 1.37.27.14.43.12.59-.07.16-.19.68-.79.86-1.06.18-.27.36-.22.61-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.33.07.12.07.68-.17 1.36Z"/></svg>
+  <span class="fab-label">Book</span>
+</a>
+
+<!-- Back to top -->
+<button class="to-top" id="toTop" aria-label="Back to top" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+  <button class="lightbox-close" id="lbClose" aria-label="Close viewer">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lbPrev" aria-label="Previous image">&#8249;</button>
+  <figure class="lightbox-figure">
+    <img id="lbImage" src="" alt="" />
+    <figcaption id="lbCaption"></figcaption>
+  </figure>
+  <button class="lightbox-nav lightbox-next" id="lbNext" aria-label="Next image">&#8250;</button>
+</div>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
